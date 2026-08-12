@@ -27,7 +27,6 @@ class SimpleChatBot:
         elif message in ["bye", "exit", "quit"]:
             return "Goodbye! Have a nice day."
 
-        #Unknown question
         else:
             return "Sorry, I do not understand that."
 
@@ -38,8 +37,7 @@ print("ChatBot: Hello! Type 'bye' to exit.")
 
 #Start conversation
 while True:
-
-    #Take input from user
+    
     user_message = input("You: ")
 
     #Get chatbot response
